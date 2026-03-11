@@ -1,0 +1,21 @@
+body{
+  font-family: Arial;
+  background:#f0f0f0;
+  text-align:center;
+}
+
+.profile{
+  width:120px;
+  border-radius:50%;
+}
+
+ul{
+  list-style:none;
+  padding:0;
+}
+
+.korek{
+  background:white;
+  padding:10px;
+  margin:20px;
+}
